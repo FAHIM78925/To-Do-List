@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Multi-List To-Do App</title>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <div class="mode-toggle" id="modeToggle"><i class="ri-sun-line"></i> Light Mode</div>
+    <h1>Multi-List To-Do</h1>
+
+    <!-- List Tabs -->
+    <div class="lists-wrapper">
+      <div class="lists" id="listTabs"></div>
+    </div>
+
+    <!-- Progress Bar + Counter -->
+    <div class="progress-wrapper">
+      <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+      <div class="task-counter" id="taskCounter">0 / 0</div>
+    </div>
+
+    <!-- Add Task (for normal lists) -->
+    <div class="input-box" id="topInputBox">
+      <input type="text" id="taskInput" placeholder="Add a new task..." />
+      <button id="addBtn">Add</button>
+    </div>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
